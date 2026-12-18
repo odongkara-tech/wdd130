@@ -11,16 +11,21 @@
   <meta name="author" content="Kenneth Maberi">
   <meta name="robots" content="index, follow">
   <title>Contact Us - Whitewater Rafting Co.</title>
-  <link rel="stylesheet" href="styles/rafting.css">
+  <link rel="stylesheet" href="styles/contact.css">
 </head>
 
 <body>
+  <div class="utility-bar">
+    <a class="book-link" href="contact.html">Book Your Adventure</a>
+    <a href="tel:+1234567890">(123) 456-7890</a>
+    <a href="mailto:info@whitewaterrraftingco.com">Email Us</a>
+  </div>
   <!-- Header -->
   <header>
     <img src="images/logo.jpg" alt="Whitewater Rafting Logo">
     <nav>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="Home_page.html">Home</a></li>
         <li><a href="about.html">About Us</a></li>
         <li><a href="trips.html">Trips</a></li>
         <li><a href="contact.html">Contact Us</a></li>
@@ -29,18 +34,141 @@
   </header>
 
   <main>
-    <h1>Whitewater Rafting Co.</h1>
-    <!-- Company Information Section -->
-    <section id="company-info">
-      <h2>Contact Information</h2>
-      <p><strong>Address:</strong> 123 River Road, Adventure City, USA</p>
-      <p><strong>Phone:</strong> (123) 456-7890</p>
-      <p><strong>Email:</strong> info@whitewaterrraftingco.com</p>
-      <h3>Our Location</h3>
-      <!-- Embedded Google Map without inline CSS for border -->
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.1502560964393!2d-122.42117238468109!3d37.77492977975939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085815e57bb0ebf%3A0x6a62b6e2e9a0f8b2!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1616666666666"
-        width="600" height="450" allowfullscreen="" loading="lazy"></iframe>
+    <section class="booking-intro">
+      <p class="eyebrow">Plan your adventure</p>
+      <h1>Book your adventure</h1>
+      <p class="booking-tagline">Get wet! Get wild! Get rafting!</p>
+      <p>You have no idea how much fun you are about to have. Free rafting photos are included on full-day trips.</p>
+    </section>
+
+    <section id="booking">
+      <div class="booking-form-wrap">
+        <h2>Request a Booking</h2>
+        <form action="process_form.php" method="post" class="booking-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Contact number</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="field">
+            <label for="country">Country</label>
+            <select id="country" name="country" required>
+              <option value="">Select country</option>
+              <option>Uganda</option>
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Kenya</option>
+              <option>South Africa</option>
+              <option>Canada</option>
+              <option>Australia</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="product">Product</label>
+            <select id="product" name="product" required>
+              <option value="">Select an adventure</option>
+              <option>Mountain Biking</option>
+              <option>White Water Tubing</option>
+              <option>Flat Water Tubing</option>
+              <option>Nile Midday Cruise</option>
+              <option>Grade 3 White Water Rafting</option>
+              <option>Family Float</option>
+              <option>Nile Sunset Cruise</option>
+              <option>Kayak Cruises</option>
+              <option>Explorers River Camp</option>
+              <option>Grade 5 White Water Rafting</option>
+              <option>Tandem Kayaking</option>
+              <option>White Water Kayaking</option>
+              <option>Nile SUP</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="field">
+            <label for="adults">Number of adults</label>
+            <input type="number" id="adults" name="adults" min="1" value="1" required>
+          </div>
+          <div class="field">
+            <label for="children">Number of children, including ages</label>
+            <input type="text" id="children" name="children" placeholder="Example: 2 (ages 8 and 12)">
+          </div>
+          <div class="field">
+            <label for="discount">Discount code</label>
+            <input type="text" id="discount" name="discount">
+          </div>
+          <div class="field">
+            <label for="heard-about">How did you hear about us?</label>
+            <select id="heard-about" name="heard-about">
+              <option value="">Select one</option>
+              <option>Search engine</option>
+              <option>Social media</option>
+              <option>Friend or family</option>
+              <option>Travel guide</option>
+              <option>Hotel or tour operator</option>
+            </select>
+          </div>
+          <div class="field field-full">
+            <label for="message">Message or special request</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+          </div>
+          <label class="consent field-full">
+            <input type="checkbox" name="consent" required>
+            By sending this form you agree that Whitewater Rafting Co. may use your message to reply to you and check it for spam.
+          </label>
+          <button type="submit" class="field-full">Send Booking Request</button>
+        </form>
+      </div>
+
+      <aside class="contact-card">
+        <h2>Contact Information</h2>
+        <p><strong>Address</strong><br>123 River Road, Adventure City, USA</p>
+        <p><strong>Phone</strong><br><a href="tel:+1234567890">(123) 456-7890</a></p>
+        <p><strong>Email</strong><br><a href="mailto:info@whitewaterrraftingco.com">info@whitewaterrraftingco.com</a></p>
+        <div class="contact-social">
+          <a class="social-logo twitter-logo" href="https://twitter.com/NRERafting" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 7.1v.5c0 5.2-3.9 11.1-11.1 11.1-2.2 0-4.3-.7-6-1.8h.9c1.8 0 3.5-.6 4.8-1.7-1.7 0-3.1-1.1-3.6-2.6.2 0 .5.1.8.1.4 0 .7-.1 1-.1-1.8-.4-3.1-1.9-3.1-3.8.5.3 1.1.5 1.7.5-1.1-.7-1.8-1.9-1.8-3.2 0-.7.2-1.4.5-1.9 1.9 2.3 4.7 3.8 7.9 4-.1-.3-.1-.6-.1-.9 0-2.1 1.7-3.8 3.8-3.8 1.1 0 2.1.5 2.8 1.2.9-.2 1.7-.5 2.4-.9-.3.9-.9 1.6-1.7 2.1.8-.1 1.5-.3 2.2-.6-.5.8-1.1 1.5-1.8 2z"/></svg></a>
+          <a class="social-logo instagram-logo" href="https://instagram.com/nileriverexplorers" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+          <a class="social-logo youtube-logo" href="https://www.youtube.com/user/NileRiverExplorers" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 7.1c-.2-1.1-1.1-2-2.2-2.2C17.4 4.5 14.7 4.5 12 4.5s-5.4 0-7.3.4c-1.1.2-2 1.1-2.2 2.2C2.2 8.2 2.2 10 2.2 12s0 3.8.3 4.9c.2 1.1 1.1 2 2.2 2.2 1.9.4 4.6.4 7.3.4s5.4 0 7.3-.4c1.1-.2 2-1.1 2.2-2.2.3-1.1.3-2.9.3-4.9s0-3.8-.3-4.9z"/><path class="play" d="M10 8.8l5.6 3.2-5.6 3.2z"/></svg></a>
+          <a class="social-logo facebook-logo" href="https://www.facebook.com/NileRiverExplorers/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7c0-.7.5-1 1.1-1H18V2h-3.5C11.2 2 10 4.1 10 7v1.5H7V12h3v10h4V12h3.4l.6-3.5H14z"/></svg></a>
+        </div>
+        <iframe
+          title="Whitewater Rafting location map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.1502560964393!2d-122.42117238468109!3d37.77492977975939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085815e57bb0ebf%3A0x6a62b6e2e9a0f8b2!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1616666666666"
+          width="600" height="260" allowfullscreen="" loading="lazy"></iframe>
+      </aside>
+    </section>
+
+    <section id="client-reviews">
+      <p class="eyebrow">Guest stories</p>
+      <h2>Our clients say it best</h2>
+      <div class="review-grid">
+        <article>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <h3>Beautiful spot</h3>
+          <p>“A beautiful place to relax with great food and an unforgettable rafting experience.”</p>
+          <strong>— Ecoplastile 2024</strong>
+        </article>
+        <article>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <h3>What an adventure!</h3>
+          <p>“Our guide was patient, knowledgeable, engaging, and clear. The whole team was attentive and magnificent.”</p>
+          <strong>— Clare Magona</strong>
+        </article>
+        <article>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <h3>Gorgeous oasis</h3>
+          <p>“Lots of activities with professional guides, good food, and friendly, helpful service.”</p>
+          <strong>— Andrew Bean</strong>
+        </article>
+      </div>
     </section>
 
     <!-- Employee Profiles Section -->
@@ -48,70 +176,53 @@
       <h2>Meet Our Team</h2>
       <div class="profiles">
         <figure>
-          <img src="images/employee1.jpg" alt="John Doe, Lead Guide">
-          <figcaption>John Doe – Lead Guide</figcaption>
+          <img src="images/employee x.jpg" alt="Ronald Odongkara, Lead Guide">
+          <figcaption>Ronald Odongkara – Lead Guide</figcaption>
         </figure>
         <figure>
-          <img src="images/employee2.jpg" alt="Jane Smith, Safety Manager">
+          <img src="images/jane.jpg" alt="Jane Smith, Safety Manager">
           <figcaption>Jane Smith – Safety Manager</figcaption>
         </figure>
         <figure>
-          <img src="images/employee3.jpg" alt="Mike Brown, Adventure Coordinator">
+          <img src="images/adventure.jpg" alt="Mike Brown, Adventure Coordinator">
           <figcaption>Mike Brown – Adventure Coordinator</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Contact Form Section -->
-    <section id="contact-form">
-      <h2>Get in Touch</h2>
-      <form action="process_form.php" method="post">
-        <label for="name">Your Name:</label>
-        <input type="text" id="name" name="name" required>
-
-        <label for="email">Your Email:</label>
-        <input type="email" id="email" name="email" required>
-
-        <fieldset>
-          <legend>Purpose of Your Message:</legend>
-          <label>
-            <input type="radio" id="purpose-general" name="purpose" value="general" required>
-            General Inquiry
-          </label>
-          <label>
-            <input type="radio" id="purpose-reservation" name="purpose" value="reservation">
-            Reservation Question
-          </label>
-          <label>
-            <input type="radio" id="purpose-suggestion" name="purpose" value="suggestion">
-            Website Suggestion
-          </label>
-        </fieldset>
-
-        <label for="message">Your Message:</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-
-        <label for="subscribe">
-          <input type="checkbox" id="subscribe" name="subscribe">
-          Please subscribe me to the monthly newsletter
-        </label>
-
-        <button type="submit">Send Your Message</button>
-      </form>
-    </section>
   </main>
 
   <!-- Footer -->
   <footer>
     <div class="footer-content">
-      <p>&copy; 2026 Whitewater Rafting Co. | Designed by Ronald Odongkara | <a href="https://app.moqups.com/l8XodFEIWwliZtaFkqlSGLhdMnUgUyrs/view/page/ad64222d5?ui=0&fit_width=1" target="_blank">View Contact Page Wireframe</a></p>
-      <nav class="socialmedia">
-        <ul>
-          <li><a href="#"><img src="images/facebook-icon.png" alt="Facebook"></a></li>
-          <li><a href="#"><img src="images/twitter-icon.png" alt="Twitter"></a></li>
-          <li><a href="#"><img src="images/instagram-icon.jpeg" alt="Instagram"></a></li>
-        </ul>
-      </nav>
+      <div class="footer-grid">
+        <nav class="footer-links" aria-label="Adventure links">
+          <a href="trips.html">Rafting</a>
+          <a href="trips.html">Tubing</a>
+          <a href="trips.html">Cruises</a>
+          <a href="trips.html">Other Activities</a>
+          <a href="trips.html">Accommodation</a>
+        </nav>
+        <nav class="footer-links" aria-label="Information links">
+          <a href="trips.html">Offers</a>
+          <a href="about.html">Travel Guide</a>
+          <a href="about.html">About</a>
+          <a href="trips.html">Rates</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <div class="footer-contact">
+          <a href="tel:+1234567890">(123) 456-7890</a>
+          <a href="mailto:info@whitewaterrraftingco.com">info@whitewaterrraftingco.com</a>
+          <nav class="socialmedia" aria-label="Social media links">
+            <a class="social-logo twitter-logo" href="https://twitter.com/NRERafting" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 7.1v.5c0 5.2-3.9 11.1-11.1 11.1-2.2 0-4.3-.7-6-1.8h.9c1.8 0 3.5-.6 4.8-1.7-1.7 0-3.1-1.1-3.6-2.6.2 0 .5.1.8.1.4 0 .7-.1 1-.1-1.8-.4-3.1-1.9-3.1-3.8.5.3 1.1.5 1.7.5-1.1-.7-1.8-1.9-1.8-3.2 0-.7.2-1.4.5-1.9 1.9 2.3 4.7 3.8 7.9 4-.1-.3-.1-.6-.1-.9 0-2.1 1.7-3.8 3.8-3.8 1.1 0 2.1.5 2.8 1.2.9-.2 1.7-.5 2.4-.9-.3.9-.9 1.6-1.7 2.1.8-.1 1.5-.3 2.2-.6-.5.8-1.1 1.5-1.8 2z"/></svg></a>
+            <a class="social-logo instagram-logo" href="https://instagram.com/nileriverexplorers" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg></a>
+            <a class="social-logo youtube-logo" href="https://www.youtube.com/user/NileRiverExplorers" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 7.1c-.2-1.1-1.1-2-2.2-2.2C17.4 4.5 14.7 4.5 12 4.5s-5.4 0-7.3.4c-1.1.2-2 1.1-2.2 2.2C2.2 8.2 2.2 10 2.2 12s0 3.8.3 4.9c.2 1.1 1.1 2 2.2 2.2 1.9.4 4.6.4 7.3.4s5.4 0 7.3-.4c1.1-.2 2-1.1 2.2-2.2.3-1.1.3-2.9.3-4.9s0-3.8-.3-4.9z"/><path class="play" d="M10 8.8l5.6 3.2-5.6 3.2z"/></svg></a>
+            <a class="social-logo facebook-logo" href="https://www.facebook.com/NileRiverExplorers/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7c0-.7.5-1 1.1-1H18V2h-3.5C11.2 2 10 4.1 10 7v1.5H7V12h3v10h4V12h3.4l.6-3.5H14z"/></svg></a>
+            <a class="social-logo tripadvisor-logo" href="https://www.tripadvisor.com/Attraction_Review-g480250-d1596849-Reviews-Nile_River_Explorers-Jinja_Eastern_Region.html" target="_blank" rel="noopener noreferrer" aria-label="Tripadvisor"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="14" r="3"/><circle cx="17" cy="14" r="3"/><circle cx="7" cy="14" r="1.2"/><circle cx="17" cy="14" r="1.2"/><path d="M4 14H2.5c.4-3 2.5-5.5 5.5-5.5h8c3 0 5.1 2.5 5.5 5.5H20l-2.7-4.8-2.1 2.1H8.8l-2.1-2.1L4 14zm8-3.8h-1.8L12 8l1.8 2.2H12z"/></svg></a>
+          </nav>
+        </div>
+      </div>
+      <p class="footer-copyright">&copy; 2026 Whitewater Rafting Co. | Designed by Ronald Odongkara</p>
     </div>
   </footer>
 </body>
