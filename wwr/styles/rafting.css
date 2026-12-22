@@ -91,6 +91,70 @@ header nav a[aria-current="page"] {
     color: var(--blue);
 }
 
+.mega-nav {
+    position: relative;
+    z-index: 20;
+    background: #fff;
+    border-bottom: 1px solid #dce7eb;
+}
+
+.mega-nav > ul {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 0 10px;
+    list-style: none;
+}
+
+.mega-nav li {
+    position: relative;
+}
+
+.mega-nav a {
+    display: block;
+    padding: 11px 9px;
+    color: var(--navy);
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
+.mega-nav a:hover,
+.mega-nav a:focus {
+    color: var(--blue);
+}
+
+.mega-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    margin: 0;
+    padding: 8px 0;
+    display: none;
+    background: #fff;
+    border: 1px solid #dce7eb;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 10px 24px rgba(6, 61, 81, 0.16);
+    list-style: none;
+}
+
+.mega-dropdown a {
+    padding: 9px 14px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.82rem;
+    white-space: normal;
+}
+
+.mega-item:hover > .mega-dropdown,
+.mega-item:focus-within > .mega-dropdown {
+    display: block;
+}
+
 main {
     width: min(1180px, calc(100% - 40px));
     margin: 0 auto;
@@ -427,5 +491,24 @@ footer {
     .footer-links,
     .footer-contact {
         align-items: center;
+    }
+
+    .mega-nav {
+        overflow-x: auto;
+    }
+
+    .mega-nav > ul {
+        width: max-content;
+        min-width: 100%;
+        justify-content: flex-start;
+    }
+
+    .mega-dropdown {
+        position: fixed;
+        top: auto;
+        left: 12px;
+        right: 12px;
+        max-height: 55vh;
+        overflow-y: auto;
     }
 }
